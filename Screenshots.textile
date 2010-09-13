@@ -1,0 +1,6 @@
+
+Viewing a gzipped syslog file:
+!http://tstack.github.com/lnav/lnav-syslog.png!
+
+The histogram view of the same syslog file:
+!http://tstack.github.com/lnav/lnav-hist.png!
