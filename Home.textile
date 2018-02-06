@@ -5,5 +5,3 @@ messages from different files, generate histograms of messages over time, and pr
 
 For more information, read the:
 * "Builtin Help Text":http://github.com/tstack/lnav/blob/master/src/help.txt -- This file is viewable in the program using the '?' key.
-
-just try
